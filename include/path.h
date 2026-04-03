@@ -1,0 +1,1 @@
+#define MAC_PATH "/sys/class/net/enp3s0/address"
